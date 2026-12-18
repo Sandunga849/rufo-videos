@@ -2,12 +2,13 @@
 
 ## Ahorro de uso (leer siempre)
 - Una sesión nueva por cada vídeo. No seguir en sesiones largas: cada mensaje relee todo el historial.
-- Todo lo necesario para hacer un vídeo vive en este repo: scripts, personajes, fondos y configuración. Al terminar cada vídeo, haz commit y push del código y los recursos nuevos, no de los cuadros ni de los renders intermedios.
+- Todo lo necesario para hacer un vídeo vive en este repo: scripts, personajes, fondos, música y configuración. Al terminar cada vídeo, haz commit y push del código y los recursos nuevos, no de los cuadros ni de los renders intermedios.
 - Respuestas cortas. No pegues logs enteros: usa `tail -n 20`.
 - Lanza los renders en segundo plano y espera el aviso de fin. No revises el progreso cada poco tiempo.
 - No abras los .mp4 ni imágenes a tamaño completo. Para revisar, saca 2 o 3 miniaturas pequeñas (`scale=360:-1`).
 
 ## Render rápido (obligatorio en el script de render)
+Medido: un vídeo de 2 min pasa de ~27 min a ~1,2 min con estas reglas.
 - Envía los cuadros a ffmpeg por tubería (`-f rawvideo -pix_fmt rgb24 -i -`). Nunca guardes un PNG por cuadro.
 - Reparte los cuadros entre todos los núcleos (`multiprocessing.Pool(os.cpu_count())` con `imap`, en orden).
 - Carga imágenes y fuentes una sola vez. Guarda en caché las capas fijas y cada subtítulo ya dibujado.
@@ -16,5 +17,32 @@
 - Codifica con x264 `-preset veryfast -crf 20 -pix_fmt yuv420p`.
 - Saca primero un borrador a 540x960 para revisar. El render final a 1080x1920 solo cuando esté aprobado.
 
+## Criterios del proyecto
+Lo rellenó la sesión original de Rufo con todo lo que pidió el usuario. Respétalo salvo que el usuario diga otra cosa.
+
+### Estilo de vídeo
+(Pendiente.) Visto en los vídeos ya hechos: vertical 1080x1920, 30 fps, H.264 + AAC, entre 50 s y 1 min 45 s; subtítulos palabra por palabra en blanco con borde negro y palabras clave en rojo; bocadillos de diálogo blancos.
+
+### Animaciones
+(Pendiente: tipo de movimiento de cámara y de personajes, transiciones, ritmo de cortes.)
+
+### Personajes
+(Pendiente: de cada uno, nombre, aspecto, personalidad y archivo en `assets/personajes/`.)
+
+### Voz
+(Pendiente: herramienta, voz exacta, velocidad, tono y acento. Sin claves: solo el nombre de la variable de entorno.)
+
+### Música de fondo
+(Pendiente: los audios que envió el usuario, en `assets/musica/`; volumen respecto a la voz y cuándo se usa cada uno.)
+
+### Subtítulos y textos
+(Pendiente: fuente y su archivo, tamaño, colores, cuándo se resalta una palabra, bocadillos.)
+
+### Guion y formato
+(Pendiente: duración, estructura, gancho inicial, cierre, vídeos en varias partes.)
+
 ## Cómo se hace un vídeo
-(Pendiente: lo completa la sesión de Rufo. Pasos, comandos y dónde están los personajes, en menos de 40 líneas.)
+(Pendiente: pasos y comandos, en menos de 40 líneas.)
+
+## Ejecutar en local
+(Pendiente: programas a instalar (ffmpeg, versión de Python, fuentes), `pip install -r requirements.txt` y variables de entorno necesarias.)
