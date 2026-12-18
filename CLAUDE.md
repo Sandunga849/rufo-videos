@@ -18,7 +18,7 @@ Medido: un vídeo de 2 min pasa de ~27 min a ~1,2 min con estas reglas.
 - Saca primero un borrador a 540x960 para revisar. El render final a 1080x1920 solo cuando esté aprobado.
 
 ## Criterios del proyecto
-Lo rellenó la sesión original de Rufo con todo lo que pidió el usuario. Respétalo salvo que el usuario diga otra cosa.
+Lo rellenó la sesión original de Rufo con todo lo que pidió el usuario. Al usuario le costó mucho llegar a este acabado: respétalo al pie de la letra salvo que diga otra cosa. Valores exactos, nunca aproximados.
 
 ### Estilo de vídeo
 (Pendiente.) Visto en los vídeos ya hechos: vertical 1080x1920, 30 fps, H.264 + AAC, entre 50 s y 1 min 45 s; subtítulos palabra por palabra en blanco con borde negro y palabras clave en rojo; bocadillos de diálogo blancos.
@@ -27,13 +27,13 @@ Lo rellenó la sesión original de Rufo con todo lo que pidió el usuario. Resp�
 (Pendiente: tipo de movimiento de cámara y de personajes, transiciones, ritmo de cortes.)
 
 ### Personajes
-(Pendiente: de cada uno, nombre, aspecto, personalidad y archivo en `assets/personajes/`.)
+(Pendiente: una ficha por personaje con nombre, aspecto, ropa exacta y colores, personalidad, cómo habla y sus archivos en `assets/personajes/`. Como mínimo: Rufo con su vestimenta exacta, Luna, Kiki (la gallina o pollo del salón), la abuela, la maestra, el panadero y todos los demás que hayan salido en los vídeos.)
 
 ### Voz
-(Pendiente: herramienta, voz exacta, velocidad, tono y acento. Sin claves: solo el nombre de la variable de entorno.)
+(Pendiente: el acabado final que aprobó el usuario. Herramienta y modelo, voz exacta (nombre e ID), idioma y acento, velocidad, tono, todos los ajustes (estabilidad, similitud, estilo…), el postproceso (ecualización, cambio de tono, efectos) y la función o el comando exacto que la genera. Si cada personaje tiene su voz, una línea por personaje. Guarda una muestra de referencia de unos 10 s en `assets/voz/`. Sin claves: solo el nombre de la variable de entorno.)
 
-### Música de fondo
-(Pendiente: los audios que envió el usuario, en `assets/musica/`; volumen respecto a la voz y cuándo se usa cada uno.)
+### Música y sonido de fondo
+(Pendiente: los audios que envió el usuario, en `assets/musica/`, y los efectos de sonido, en `assets/sonidos/`. Cuándo se usa cada uno, volumen exacto respecto a la voz (en dB), si baja cuando hay voz, fundidos de entrada y salida, si se repite en bucle y el comando exacto de mezcla.)
 
 ### Subtítulos y textos
 (Pendiente: fuente y su archivo, tamaño, colores, cuándo se resalta una palabra, bocadillos.)
